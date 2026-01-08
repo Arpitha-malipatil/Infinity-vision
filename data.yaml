@@ -1,0 +1,68 @@
+# YOLOv8 Dataset Configuration
+# Train/val/test sets as 1) dir: path/to/imgs, 2) file: path/to/imgs.txt, or 3) list: [path/to/imgs1, path/to/imgs2, ..]
+path: ./dataset  # dataset root dir
+train: images/train  # train images (relative to 'path')
+val: images/val  # val images (relative to 'path')
+test:  # test images (optional)
+
+# Number of classes
+nc: 56
+
+# Class names (must match labels.txt exactly)
+names: 
+  0: door
+  1: stairs_up
+  2: stairs_down
+  3: elevator
+  4: crosswalk
+  5: traffic_light_red
+  6: traffic_light_green
+  7: sidewalk_edge
+  8: bus_stop
+  9: train_platform
+  10: street_sign
+  11: wall
+  12: window
+  13: emergency_exit
+  14: car
+  15: bicycle
+  16: motorcycle
+  17: bus
+  18: truck
+  19: person
+  20: handbag
+  21: backpack
+  22: clothing
+  23: shoes
+  24: chair
+  25: table
+  26: sofa
+  27: bed
+  28: stove
+  29: microwave
+  30: fridge
+  31: refrigerator
+  32: bottle
+  33: cup
+  34: medicine_bottle
+  35: keys
+  36: phone
+  37: light_switch
+  38: cash
+  39: coin
+  40: credit_card
+  41: debit_card
+  42: document
+  43: printed_text
+  44: handwritten_text
+  45: label
+  46: trash_bin
+  47: pothole
+  48: open_hole
+  49: drain
+  50: pole
+  51: signpost
+  52: fire
+  53: smoke
+  54: water
+  55: fan

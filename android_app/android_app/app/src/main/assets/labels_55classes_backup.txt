@@ -1,0 +1,71 @@
+# Building and Infrastructure
+door
+stairs_up
+stairs_down
+elevator
+crosswalk
+traffic_light_red
+traffic_light_green
+sidewalk_edge
+bus_stop
+train_platform
+street_sign
+wall
+window
+emergency_exit
+
+# Vehicles and Transportation
+car
+bicycle
+motorcycle
+bus
+truck
+
+# People and Personal Items
+person
+handbag
+backpack
+clothing
+shoes
+
+# Furniture and Appliances
+chair
+table
+sofa
+bed
+stove
+microwave
+fridge
+refrigerator
+fan
+
+# Household Items
+bottle
+cup
+medicine_bottle
+keys
+phone
+light_switch
+
+# Currency and Documents
+cash
+coin
+credit_card
+debit_card
+document
+printed_text
+handwritten_text
+label
+
+# Outdoor Objects
+trash_bin
+pothole
+open_hole
+drain
+pole
+signpost
+
+# Safety Hazards
+fire
+smoke
+water
